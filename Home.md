@@ -31,7 +31,7 @@ This Keylogger application was created by [Zeeshan Asad](https://www.linkedin.co
 
 ### License
 
-This project is licensed under the [MIT License](https://github.com/ZeshanAsad/PRODIGY_CS_05/blob/main/LICENSE), allowing for free use, modification, and distribution.
+This project is licensed under the [MIT License](https://github.com/ZeshanAsad/PRODIGY_CS_04/blob/main/LICENSE), allowing for free use, modification, and distribution.
 However, users of this code are required to give credit to its original creator when using or modifying the code.
 
 _**For further assistance or inquiries, please refer to the project documentation or contact the developer.**_
