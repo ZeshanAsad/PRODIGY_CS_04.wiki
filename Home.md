@@ -25,6 +25,10 @@ A sample output file (zdkeylog.txt) is provided in the repository, allowing user
 ### Conclusion
 The Keylogger provides a simple and effective way to capture and log keystrokes on a user's system. However, it's crucial to use the tool responsibly and ethically, respecting privacy and compliance with regulations.
 
+### About
+
+This Keylogger application was created by [Zeeshan Asad](https://www.linkedin.com/in/zeeshan-asad-90630822a/) for educational and demonstration purposes.
+
 ### License
 
 This project is licensed under the [MIT License](https://github.com/ZeshanAsad/PRODIGY_CS_05/blob/main/LICENSE), allowing for free use, modification, and distribution.
